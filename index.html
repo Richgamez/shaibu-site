@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shaibu</title>
+    <style>
+        body 
+        {
+            background-color: lightblue;
+            text-align: center;
+        }
+        img {
+            transition: width 0.3s ease;
+        }
+        h1 {
+            color: darkblue;
+        }
+        a {
+            color: red;
+            font-size: 20px;
+            background-color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+        a:hover{
+            background-color: red;
+            color: white;
+            transition: 0.3s;
+        }
+        @media screen and (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+            img {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">home</a> |
+        <a href="page2.html">page 2</a> |
+        <a href="gallery.html">gallery</a>
+    </nav>
+    <br>
+    <h1> shaibu </h1>
+    <p>this is my second try project</p>
+    <img src="https://picsum.photos/200">
+    <ul>
+        <li>football 1</li>
+    </ul>
+    <a href="page2.html">Click here to go to Page 2</a>
+</body>
+</html>
