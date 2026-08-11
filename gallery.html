@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shaibu gallery</title>
+<style>
+    body {
+        background-color: lightgreen;
+        text-align: center;
+    }
+    h1 {
+  color: darkgreen;
+    }
+    img {
+        width: 250px;
+        margin: 10px;
+        border-radius: 15px;
+    }
+     img {
+        transition: width 0.3s ease;
+    }
+    a {
+        color: darkgreen;
+        font-size: 20px;
+        background-color: white;
+        padding: 10px 10px;
+        text-decoration: none;
+        border-radius: 8px;
+    }
+    a :hover{
+        background-color: darkgreen;
+        color: white;
+        transition: 0.3s;
+    }
+    @media screen and (max-width: 600px) {
+        nav a {
+            display: block;
+            margin: 10px 0;
+        }
+        img {
+            width: 90%;
+        }
+    }
+    </style>
+</body>
+<nav>
+    <a href="index.html">home</a> |
+    <a href="page2.html">page 2</a> |
+    <a href="gallery.html">gallery</a>
+</nav>
+<br>
+ <h1> my photo gallery</h1>
+ <img src="https://picsum.photos/200/200" alt="photo 1">
+ <img src="https://picsum.photos/201/200" alt="photo 2">
+ <img src="https://picsum.photos/202/200" alt="photo 3">
+ <br><br>
+  <a href="index.html">go back home</a>
+  <script>
+        alert("welcome to shaibu's gallery!");
+        // when you click an image, it gets bigger
+        const images = document.querySelectorAll("img");
+        images.forEach(function(img) {
+            img.style.cursor = "pointer"; // show hand cursor
+            img.onclick = function() {
+                 if(img.style.width === "400px") {
+                    img.style.width = "250px"; // go back to normal
+                 } else {
+                    img.style.width = "400px"; // get big
+                 }
+                 }
+            } );
+    </script>
+</html>
